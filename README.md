@@ -74,5 +74,5 @@ I am a dedicated **Full Stack Developer** with a passion for building scalable b
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=princetyagi2022&theme=radical&hide_border=true" alt="Streak" />
+  <img src="https://github-readme-streak-stats.demolab.com/?user=princetyagi2022&theme=radical&hide_border=true" alt="Streak" />
 </div>
